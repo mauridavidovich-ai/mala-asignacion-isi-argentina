@@ -1,0 +1,28 @@
+"muestra","censo","ramas","theil","desvio_log","p90_p10"
+"Todas las ramas",1914,55,0.161,0.493,4.446
+"Todas las ramas",1935,66,0.091,0.38,2.31
+"Todas las ramas",1946,69,0.098,0.383,2.71
+"Todas las ramas",1953,70,0.121,0.403,2.639
+"Todas las ramas",1963,79,0.182,0.533,3.976
+"Todas las ramas",1973,76,0.172,0.484,3.659
+"Todas las ramas",1984,76,0.543,0.666,5.173
+"Todas las ramas",1993,77,0.4,0.557,3.905
+"Todas las ramas",2003,77,0.243,0.567,4.057
+"Sin petroleo ni tabaco",1914,53,0.149,0.47,3.924
+"Sin petroleo ni tabaco",1935,64,0.089,0.375,2.31
+"Sin petroleo ni tabaco",1946,67,0.063,0.341,2.71
+"Sin petroleo ni tabaco",1953,68,0.061,0.344,2.618
+"Sin petroleo ni tabaco",1963,77,0.117,0.484,3.92
+"Sin petroleo ni tabaco",1973,74,0.099,0.443,3.586
+"Sin petroleo ni tabaco",1984,74,0.169,0.58,4.912
+"Sin petroleo ni tabaco",1993,75,0.118,0.453,3.935
+"Sin petroleo ni tabaco",2003,75,0.158,0.525,4.057
+"Panel balanceado, sin petroleo ni tabaco",1914,49,0.15,0.475,3.924
+"Panel balanceado, sin petroleo ni tabaco",1935,60,0.09,0.378,2.31
+"Panel balanceado, sin petroleo ni tabaco",1946,60,0.062,0.339,2.71
+"Panel balanceado, sin petroleo ni tabaco",1953,60,0.06,0.343,2.618
+"Panel balanceado, sin petroleo ni tabaco",1963,60,0.108,0.472,3.892
+"Panel balanceado, sin petroleo ni tabaco",1973,60,0.106,0.454,3.659
+"Panel balanceado, sin petroleo ni tabaco",1984,60,0.17,0.583,5.227
+"Panel balanceado, sin petroleo ni tabaco",1993,60,0.124,0.459,3.564
+"Panel balanceado, sin petroleo ni tabaco",2003,60,0.17,0.542,5.116

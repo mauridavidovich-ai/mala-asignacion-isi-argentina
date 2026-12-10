@@ -1,0 +1,17 @@
+"periodo","variable","explicada_por","ramas","coeficiente","ee","correlacion_de_rangos"
+"1963-1973","cambio en establecimientos (log)","proteccion de 1969",74,-0.37,0.26,-0.19
+"1963-1973","cambio en ocupados (log)","proteccion de 1969",74,-0.03,0.2,0.06
+"1963-1973","cambio en tamanio medio (log)","proteccion de 1969",74,0.35,0.15,0.26
+"1973-1984","cambio en establecimientos (log)","proteccion de 1969",74,-0.12,0.12,-0.08
+"1973-1984","cambio en ocupados (log)","proteccion de 1969",74,-0.33,0.11,-0.32
+"1973-1984","cambio en tamanio medio (log)","proteccion de 1969",74,-0.21,0.09,-0.28
+"1973-1984","cambio en establecimientos (log)","log del cociente de tamanios EE.UU./Argentina en 1973",74,-0.05,0.05,-0.18
+"1973-1984","cambio en tamanio medio (log)","log del cociente de tamanios EE.UU./Argentina en 1973",74,0.1,0.05,0.2
+"1984-1993","cambio en establecimientos (log)","proteccion de 1969",74,0.48,0.27,0.14
+"1984-1993","cambio en ocupados (log)","proteccion de 1969",74,0.18,0.23,-0.01
+"1984-1993","cambio en tamanio medio (log)","proteccion de 1969",74,-0.3,0.18,-0.23
+"1973-1993","cambio en establecimientos (log)","proteccion de 1969",74,0.36,0.26,0.11
+"1973-1993","cambio en ocupados (log)","proteccion de 1969",74,-0.15,0.23,-0.16
+"1973-1993","cambio en tamanio medio (log)","proteccion de 1969",74,-0.51,0.21,-0.35
+"1973-1993","cambio en establecimientos (log)","log del cociente de tamanios EE.UU./Argentina en 1973",74,-0.11,0.1,-0.18
+"1973-1993","cambio en tamanio medio (log)","log del cociente de tamanios EE.UU./Argentina en 1973",74,0.31,0.09,0.26

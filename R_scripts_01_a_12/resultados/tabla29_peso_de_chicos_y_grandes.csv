@@ -1,0 +1,10 @@
+"pais","anio","unidad","empleo_en_hasta_10_pct","empleo_en_mas_de_100_pct","establecimientos_de_hasta_10_pct"
+"Argentina",1935,"obreros",19.5,47.4,81.6
+"Argentina",1946,"obreros",17.9,47,79.3
+"Argentina",1963,"personal, clase C",29.8,41.3,88.7
+"Argentina",1963,"personal, con clases A y B",32.4,39.8,91.5
+"Argentina",1973,"personal",21.7,49.4,85.7
+"Argentina",1984,"personal",21.7,43.7,81.9
+"Argentina",1993,"puestos; corte en 150",23.4,34.1,NA
+"Estados Unidos",1963,"empleados; cortes en 9 y 99",3.3,73.8,52.3
+"Estados Unidos",1972,"empleados; cortes en 9 y 99",2.8,75.2,50.8

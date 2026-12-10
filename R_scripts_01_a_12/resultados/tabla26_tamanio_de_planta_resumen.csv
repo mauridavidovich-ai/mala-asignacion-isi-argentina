@@ -1,0 +1,4 @@
+"muestra","ramas","tamanio_arg","tamanio_eeuu","cociente_mediana","cociente_medio_ponderado","ramas_con_planta_mas_chica","ramas_cociente_mayor_a_5","establecimientos_arg","establecimientos_con_tamanio_eeuu"
+"Todas las ramas",76,12.1,59.1,3.8,4,70,26,125849,23948
+"Confianza alta y media",64,13,68,3.8,4,59,19,99285,18343
+"Confianza alta",51,13.1,70.1,3.7,3.8,46,16,80273,14669

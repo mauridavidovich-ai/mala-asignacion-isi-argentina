@@ -1,0 +1,10 @@
+"caso","rel_hasta_5","rel_mayores","desvio","ganancia"
+"1963, base",0.48,1.34,0.398,5.9
+"1963, personal sin ajustar",0.44,1.39,0.446,7.3
+"1963, con clases A y B (cota)",0.46,1.38,0.436,7
+"1963, sin ajustar y con A y B (cota)",0.43,1.43,0.479,8.3
+"1963, Capital Federal",0.63,1.22,0.251,2.6
+"1963, Gran Buenos Aires",0.46,1.27,0.383,5.1
+"1963, resto del pais",0.45,1.46,0.471,8.6
+"1973, base",0.35,1.39,0.513,8.6
+"1973, neto de impuestos internos",0.36,1.36,0.486,7.7

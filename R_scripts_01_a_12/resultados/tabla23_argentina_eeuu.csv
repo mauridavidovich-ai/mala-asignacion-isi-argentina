@@ -1,0 +1,8 @@
+"pais","anio","va_grandes_sobre_medianos","salario_grandes_sobre_medianos","empleo_en_hasta_10_pct","ganancia_todas_las_clases","ganancia_11_y_mas","ganancia_11_y_mas_masa_salarial","ganancia_con_perfil_del_otro_pais"
+"Argentina","1963",1.52,NA,28.1,5.9,1.4,NA,0.8
+"Argentina","1973",1.97,1.64,21.7,8.6,3.2,0.2,0.5
+"Argentina","1984",2.77,1.93,21.7,15.6,7.8,1,0.5
+"Argentina","1993",1.33,2.22,23.4,4,0.7,2.4,0.5
+"Estados Unidos","1963",1.31,1.24,3.3,0.6,0.5,0,1.4
+"Estados Unidos","1967",1.23,1.17,2.5,0.3,0.3,0,2.4
+"Estados Unidos","1972",1.26,1.19,2.8,0.4,0.4,0,2.5

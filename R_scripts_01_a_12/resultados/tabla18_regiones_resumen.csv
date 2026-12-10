@@ -1,0 +1,11 @@
+"caso","unidades","grupos","desvio_dentro","ganancia_trabajo_entre_jurisdicciones","ganancia_trabajo_entre_grupos","ganancia_hk_trabajo_y_capital","personal"
+"1946",22,16,0.223,2.1,1.7,10.9,1023026
+"1953",22,16,0.231,3.6,1.9,15.7,1167982
+"1963",22,16,0.256,2.6,2,9.8,1207993
+"1946 sin tabaco, petroleo ni varios",22,13,0.212,2,1.6,10.9,971313
+"1953 sin tabaco, petroleo ni varios",22,13,0.218,2.1,1.5,11.8,1116829
+"1963 sin tabaco, petroleo ni varios",22,13,0.248,2.4,1.4,8.4,1161542
+"1946 sin Patagonia austral",21,16,0.221,2,1.7,10.8,1019439
+"1953 sin Patagonia austral",21,16,0.228,3.3,1.9,15.2,1163059
+"1963 sin Patagonia austral",21,16,0.254,2.6,2,9.5,1201684
+"1963 con el personal del 30-4-1964",22,16,0.293,3.6,2.2,11.3,1207993

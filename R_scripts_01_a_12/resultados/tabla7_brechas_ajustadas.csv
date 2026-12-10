@@ -1,0 +1,19 @@
+"muestra","censo","divisiones","desvio_bruto","desvio_ajustado","ganancia_pct"
+"Todas las divisiones",1914,18,0.288,0.155,0.6
+"Todas las divisiones",1935,21,0.307,0.344,2.8
+"Todas las divisiones",1946,21,0.3,0.25,2
+"Todas las divisiones",1953,21,0.327,0.253,2.1
+"Todas las divisiones",1963,22,0.413,0.304,3.1
+"Todas las divisiones",1973,22,0.387,0.337,4.5
+"Todas las divisiones",1984,22,0.51,0.463,13.7
+"Todas las divisiones",1993,22,0.448,0.34,7.5
+"Todas las divisiones",2003,22,0.437,0.388,5.9
+"Sin petroleo ni tabaco",1914,16,0.249,0.155,0.6
+"Sin petroleo ni tabaco",1935,19,0.299,0.264,2.3
+"Sin petroleo ni tabaco",1946,19,0.244,0.242,1.9
+"Sin petroleo ni tabaco",1953,19,0.252,0.234,1.6
+"Sin petroleo ni tabaco",1963,20,0.35,0.28,2.4
+"Sin petroleo ni tabaco",1973,20,0.335,0.3,3.1
+"Sin petroleo ni tabaco",1984,20,0.398,0.395,4.7
+"Sin petroleo ni tabaco",1993,20,0.315,0.254,2
+"Sin petroleo ni tabaco",2003,20,0.383,0.344,4.1
