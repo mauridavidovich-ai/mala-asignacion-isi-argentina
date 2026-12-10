@@ -1,0 +1,68 @@
+region,codigo_escala,clase,ocupados_por_establecimiento_inferido,establecimientos_cuadro5,varones,mujeres,personal_total,establecimientos_cuadro14,valor_agregado,digito_resuelto_por_suma
+Capital Federal,3,1,Hasta 5,5044,4968,76,5044,4593,1251827,0
+Capital Federal,4,1,Hasta 5,15736,39767,8184,47951,14693,12066889,0
+Capital Federal,5,2,6 a 10,4747,27941,7788,35729,4579,10115951,0
+Capital Federal,6,3,11 a 50,1644,15854,5114,20968,1639,6830122,0
+Capital Federal,7,3,11 a 50,1420,20918,7165,28083,1377,10193139,0
+Capital Federal,8,3,11 a 50,586,13152,4458,17610,589,7910627,0
+Capital Federal,9,3,11 a 50,437,12849,5486,18335,432,8169104,0
+Capital Federal,10,4,51 a 100,256,10656,3939,14595,252,6191887,0
+Capital Federal,11,4,51 a 100,166,8672,3368,12040,164,5837812,0
+Capital Federal,12,4,51 a 100,128,8198,3243,11441,131,6452264,0
+Capital Federal,13,5,Mas de 100,161,14171,5335,19506,160,9977693,0
+Capital Federal,14,5,Mas de 100,99,12026,5478,17504,99,10285314,0
+Capital Federal,15,5,Mas de 100,92,16072,5941,22013,88,11684669,1
+Capital Federal,16,5,Mas de 100,34,8497,3044,11541,35,6005906,0
+Capital Federal,17,5,Mas de 100,23,6787,3483,10270,23,4580012,0
+Capital Federal,18,5,Mas de 100,19,8340,2425,10765,20,6014030,0
+Capital Federal,19,5,Mas de 100,11,5909,2036,7945,11,3162802,0
+Capital Federal,20,5,Mas de 100,7,4515,2036,6551,7,2560391,0
+Capital Federal,21,5,Mas de 100,16,15858,3704,19562,16,13435415,0
+Capital Federal,22,5,Mas de 100,3,3807,1181,4988,3,1945944,0
+Capital Federal,23,5,Mas de 100,3,5910,1734,7644,3,2395473,0
+Capital Federal,99,,,,,,,15,38881,0
+Partidos del Gran Buenos Aires,3,1,Hasta 5,7493,7423,70,7493,6223,1527013,0
+Partidos del Gran Buenos Aires,4,1,Hasta 5,15914,42134,5978,48112,13953,8999783,0
+Partidos del Gran Buenos Aires,5,2,6 a 10,4175,25886,4836,30722,4071,7635819,0
+Partidos del Gran Buenos Aires,6,3,11 a 50,1378,14668,2595,17263,1303,5459842,0
+Partidos del Gran Buenos Aires,7,3,11 a 50,1067,17574,3290,20864,1028,7868124,0
+Partidos del Gran Buenos Aires,8,3,11 a 50,459,11221,2488,13709,450,6021001,0
+Partidos del Gran Buenos Aires,9,3,11 a 50,352,11585,3151,14736,349,6610548,0
+Partidos del Gran Buenos Aires,10,4,51 a 100,215,9536,2701,12237,214,5933194,0
+Partidos del Gran Buenos Aires,11,4,51 a 100,137,7834,1938,9772,135,4620281,0
+Partidos del Gran Buenos Aires,12,4,51 a 100,129,8942,2463,11405,129,6302615,0
+Partidos del Gran Buenos Aires,13,5,Mas de 100,171,15913,5006,20919,173,12058801,0
+Partidos del Gran Buenos Aires,14,5,Mas de 100,80,10557,3128,13685,80,7505383,0
+Partidos del Gran Buenos Aires,15,5,Mas de 100,79,14958,4371,19329,80,13725469,0
+Partidos del Gran Buenos Aires,16,5,Mas de 100,60,16503,4479,20982,60,10914369,0
+Partidos del Gran Buenos Aires,17,5,Mas de 100,28,8730,3824,12554,28,5676662,0
+Partidos del Gran Buenos Aires,18,5,Mas de 100,33,14076,4489,18565,33,8462545,0
+Partidos del Gran Buenos Aires,19,5,Mas de 100,14,6807,3375,10182,14,5127792,0
+Partidos del Gran Buenos Aires,20,5,Mas de 100,14,10521,2048,12569,14,5749850,0
+Partidos del Gran Buenos Aires,21,5,Mas de 100,10,11096,1493,12589,10,14802247,0
+Partidos del Gran Buenos Aires,22,5,Mas de 100,8,11553,1801,13354,8,8768954,0
+Partidos del Gran Buenos Aires,23,5,Mas de 100,9,21173,1654,22827,9,14702373,0
+Partidos del Gran Buenos Aires,99,,,,,,,21,954870,0
+Resto del pais,3,1,Hasta 5,19884,19672,212,19884,17041,3197138,0
+Resto del pais,4,1,Hasta 5,44916,120080,13866,133946,40916,20543747,0
+Resto del pais,5,2,6 a 10,8856,56142,8329,64471,8369,13944690,0
+Resto del pais,6,3,11 a 50,2369,25746,3802,29548,2271,7902317,0
+Resto del pais,7,3,11 a 50,1766,29891,4143,34034,1719,10249401,0
+Resto del pais,8,3,11 a 50,753,19482,2784,22266,748,8202603,0
+Resto del pais,9,3,11 a 50,599,21169,3648,24817,609,9143205,0
+Resto del pais,10,4,51 a 100,320,14973,3063,18036,310,6966331,0
+Resto del pais,11,4,51 a 100,197,12208,1928,14136,205,6265180,0
+Resto del pais,12,4,51 a 100,173,12779,2313,15092,171,6694001,0
+Resto del pais,13,5,Mas de 100,234,23596,4323,27919,239,15510025,0
+Resto del pais,14,5,Mas de 100,122,18051,2875,20926,118,10230488,0
+Resto del pais,15,5,Mas de 100,115,22616,4808,27424,121,12838671,0
+Resto del pais,16,5,Mas de 100,55,16685,2403,19088,54,10778227,0
+Resto del pais,17,5,Mas de 100,33,11528,2729,14257,36,7751617,0
+Resto del pais,18,5,Mas de 100,30,12892,2218,15110,28,7537512,1
+Resto del pais,19,5,Mas de 100,20,9814,1081,10895,24,11343573,0
+Resto del pais,20,5,Mas de 100,13,9622,1207,10829,14,6464896,0
+Resto del pais,21,5,Mas de 100,15,16530,764,17294,16,8641018,0
+Resto del pais,22,5,Mas de 100,9,11944,234,12178,10,11131962,0
+Resto del pais,23,5,Mas de 100,8,18908,1752,20660,8,12251833,0
+Resto del pais,24,5,Mas de 100,7,31377,1977,33354,7,15115588,0
+Resto del pais,99,,,,,,,54,198433,0

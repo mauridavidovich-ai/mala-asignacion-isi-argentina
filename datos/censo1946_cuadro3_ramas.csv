@@ -1,0 +1,201 @@
+grupo,nombre,establecimientos,personal_total,empleados,obreros,familia,sueldos
+alimentos y bebidas,"Aceites comestibles, fábricas y refinerías",90,8671,1227,7433,11.0,22211
+alimentos y bebidas,Aguas gaseosas y bebidas sin alcohol,2474,11445,1637,8539,1269.0,21914
+alimentos y bebidas,"Arroz, descascaración, molienda y otras operaciones",41,800,167,631,2.0,1946
+alimentos y bebidas,estableci- mientos Azúcar,40,11336,2022,9314,,37760
+alimentos y bebidas,"Café y especias, tostado y molienda",309,2259,702,1462,95.0,5426
+alimentos y bebidas,"Carnes conservadas, embutidos y simila- res, y grasas comestibles, no elaborados en frigoríficos",512,7536,1293,6019,224.0,16720
+alimentos y bebidas,"Carnes, elaboración, incluyendo la ma- tanza de reses (frigoríficos)",20,53155,6518,46637,,137116
+alimentos y bebidas,Cerveza,17,7377,808,6569,,22947
+alimentos y bebidas,"Chocolate y sus productos, caramelos, pastillas, turrones, etcétera, no elabo- rados en confiterías o panaderías",221,9413,1415,7920,78.0,19868
+alimentos y bebidas,"Dulces, mermeladas y jaleas",83,2319,334,1933,52.0,4281
+alimentos y bebidas,"Fideos y otras pastas alimenticias, frescas y secas",719,8699,919,7323,457.0,14234
+alimentos y bebidas,"Frutas y legumbres, secas y en conserva",464,4758,289,3888,581.0,7830
+alimentos y bebidas,Galletitas y bizcochos,86,5361,1119,4204,38.0,10667
+alimentos y bebidas,Harina y otros productos de la molienda del trigo,215,8781,2048,6694,39.0,25482
+alimentos y bebidas,Helados,612,1839,179,1067,593.0,1470
+alimentos y bebidas,"Legumbres y cereales, excepto trigo, en forma de harinas u otras preparaciones",191,1809,245,1521,43.0,3885
+alimentos y bebidas,"Licores, otras bebidas alcohólicas y re- frescos",139,4945,1491,3424,30.0,15234
+alimentos y bebidas,"Malta, levadura de cereales y polvo de hornear",6,945,141,804,,3817
+alimentos y bebidas,"Manteca, crema, quesos, y demás pro- ductos de lechería",1987,15589,2212,12899,478.0,29682
+alimentos y bebidas,"Masas, pasteles, sandwiches y artículos similares, no elaborados en panaderías o fábricas de productos análogos",938,6307,1342,4211,754.0,10824
+alimentos y bebidas,Pan y otros productos elaborados en pa- naderías,7072,44781,5316,32954,6511.0,80238
+alimentos y bebidas,"Pescados, mariscos, etcétera, en conserva",67,1562,101,1440,21.0,2076
+alimentos y bebidas,Sidra,24,1137,87,1043,7.0,1839
+alimentos y bebidas,Vinagre,30,237,44,189,4.0,544
+alimentos y bebidas,"Vinos, elaboración (bodegas)",1785,10483,1473,7637,1373.0,24467
+alimentos y bebidas,"Yerba mate, molienda",67,2708,454,2241,13.0,7141
+alimentos y bebidas,Varios,85,1261,124,1088,49.0,3960
+tabaco,Cigarrillos,17,4791,793,3998,,15681
+tabaco,"Cigarros, cigarritos y tabaco picado",95,5656,309,5306,41.0,7683
+textiles,"Algodón, desmotado",106,911,396,513,2.0,3459
+textiles,"Cerda, elaboración y tejeduría",85,2244,43,2178,23.0,2971
+textiles,"Cordones, trencillas, cintas, etcétera",66,1586,144,1414,28.0,3478
+textiles,Estopa,17,277,30,243,4.0,572
+textiles,Fibras textiles,32,1635,98,1534,3.0,2415
+textiles,"Hilados y tejidos de lana, algodón y otras fibras",781,77332,4819,72349,164.0,195077
+textiles,"Lana, lavado",46,3621,262,3354,5.0,9918
+textiles,Medias,171,10139,764,9285,90.0,25255
+textiles,Pelo para sombreros,7,353,11,342,,649
+textiles,"Tejidos elásticos, con o sin confección de artículos terminados",27,816,79,724,13.0,1730
+textiles,"Tejidos y artículos de punto de lana, al- godón o mezcla",351,13737,1056,12520,161.0,29511
+textiles,Tejidos de seda,217,6552,854,5635,63.0,22904
+textiles,"estableci- mientos Teñido, blanqueo y apresto de textiles",114,5845,787,5034,24.0,15061
+textiles,"Trenzas, sogas, cabos, piola y piolfn",26,1751,91,1658,2.0,3100
+textiles,Varios,15,362,32,327,3.0,817
+confecciones,Bolsas de arpillera,17,2236,190,2044,2.0,4407
+confecciones,"Bolas de arpillera, reparación",107,1927,98,1777,52.0,3130
+confecciones,"Bordados, vainillas, plegados, festones . ojalado y zurcido",379,1263,40,1012,211.0,1569
+confecciones,Calzado de tela con cuero u otras mate- rias,226,7306,361,6838,107.0,12199
+confecciones,"Camisas y ropa interior para hombre, con- feccionadas en casas dedicadas a esta sola producción",417,2234,712,1347,175.0,11115
+confecciones,"Colchones de lana, estopa, etcétera",282,637,38,450,149.0,932
+confecciones,Corbatas,53,303,228,66,9.0,2113
+confecciones,"Fajas, corsés, corpiños, etcétera",150,1209,238,908,63.0,2355
+confecciones,Gorras y sombreros de tela para hombre,36,139,11,97,31.0,297
+confecciones,"Hilos, bobinado en carreteles, ovillos, etcé- tera",16,416,58,355,3.0,895
+confecciones,"Impermeables y perramus, y capas, pon- chos, etcétera, de telas impermeables",70,616,111,481,24.0,3064
+confecciones,Ligas y tiradores,23,361,51,303,7.0,457
+confecciones,Pañuelos,31,435,52,370,13.0,691
+confecciones,Prendas de vestir y otros artículos confec- cionados con pieles,453,2378,358,1807,213.0,5684
+confecciones,"Ropa exterior e interior, para hombre, mujer o niños, y otros artículos de tela, confeccionados por grandes tiendas o almacenes",12,1389,188,1200,1.0,9690
+confecciones,"Ropa exterior para hombre o niño, confec- cionada en estableoimientos denomina- dos roperías, que también producen ro- pa interior, de cama, etcétera",774,7722,2248,5165,309.0,46829
+confecciones,"Ropa exterior para hombre o niño, confee- cionada en sastrerías",5088,18157,3862,12409,1886.0,57961
+confecciones,"Ropa exterior para mujer o niña, confec- cionada en casa., de modas o talleres de modista_",964,5163,498,4307,358.0,7829
+confecciones,"Ropa para mujer o niños, para uso ex- terior o interior, confeccionada en esta- blecimientos denominados tiendas y/o lencerías, que también producen ropa de cama, etcétera",556,6605,1638,4703,264.0,22761
+confecciones,"Sombreros de fieltro, castor, etcétera, pa- ra hombre, y fieltros para sombreros",86,2371,378,1978,15.0,5999
+confecciones,Sombreros de paja,9,110,14,89,7.0,172
+confecciones,"Sombreros para mujer, hechos en fábricas o en casa., de modas",249,907,125,680,102.0,1394
+confecciones,"Tapicerías, cortinas, etcétera",190,980,194,721,65.0,2327
+confecciones,"Toldos, carpas, velas, banderas, etcétera",127,662,50,555,57.0,1339
+confecciones,Varios,94,1602,117,1450,35.0,3701
+madera,"Ataúdes, urnas y ornamentos funera- rios",126,1014,32,937,45.0,2020
+madera,Cajones para envase y embalaje,490,9190,312,8753,125.0,15857
+madera,Carbón vegetal,729,6644,110,6040,494.0,9023
+madera,"Corcho, tapones y otras formas",83,1353,96,1230,27.0,2424
+madera,"e3tableci- mientos Instalaciones para comercios, oficinas1 etcétera, (mostradores, estanterías, vi- trinas análogos)",160,1628,170,1422,36.0,4212
+madera,"Maderas, aserrado preparación, (aserra- deros corralones)",1009,10070,929,8852,289.0,17261
+madera,Maderas compensadas placas para ear- pintería,21,1636,104,1532,,2217
+madera,"Maderas, elaboración en diversas formas (carpinterías), torneado otras opera- ciones análogas",895,3543,244,3114,185.0,6054
+madera,"Maderas, extracción corte, inclu endo algunas formas de aserrado (obrajes)",1059,34297,1594,32339,364.0,48700
+madera,Moldes para fundición de metales,67,247,7,231,9.0,486
+madera,"Muebles, exclusive los de mimbre",2265,19690,1039,18190,461.0,45247
+madera,"Muebles diversos artículos de mimbre, caña, paja, etcétera",284,1205,42,1034,129.0,1623
+madera,Parquets,60,1566,105,1449,12.0,2909
+madera,"Puertas ventanas, marcos, etcétera",2317,9948,449,8827,672.0,18127
+madera,"Toneles, cascos, barricas, barriles, etcé- tera",68,1075,44,1015,16.0,2371
+madera,Varios,446,3535,269,3149,117.0,5328
+papel y carton,Cajas otros envases de cartón,214,6134,311,5773,50.0,10157
+papel y carton,Celulosa pasta mecánica de madera,11,418,28,390,,1700
+papel y carton,"Cuadernos, blocks, libros en blanco ar- tículos similares de librería",14,568,33,530,5.0,869
+papel y carton,"Papel, cartón cartulina",50,6483,462,6016,5.0,18447
+papel y carton,Sobres bolsas de papel,106,3124,302,2763,59.0,6197
+papel y carton,Varios,129,2373,237,2109,27.0,3811
+imprenta y publicaciones,"Diarios, periódicos revistas",524,12445,5123,7153,169.0,48644
+imprenta y publicaciones,"Imprentas, incluso litografía talleres de encuadernación",2391,30399,3472,26265,662.0,69941
+imprenta y publicaciones,"Industrias anexas de las artes gráficas (es- tereotipia, electrotipia, fotograbado, fundición de tipos, composición, e .cé- tera), no efectuados en imprentas o ta- lleres de diarios, periódicos o revistas",141,1363,134,1214,15.0,3931
+productos quimicos,Aguas para lavar,160,471,36,337,98.0,751
+productos quimicos,Aceites vegetales,73,3678,393,3283,2.0,6817
+productos quimicos,"Alco ol, destilerías desnaturalización",42,1801,142,1659,,3281
+productos quimicos,Ceras para lustrar,21,264,95,162,7.0,765
+productos quimicos,"Colores, pinturas barnices",132,3495,1219,2259,17.0,11838
+productos quimicos,Curtientes,25,4421,353,4067,1.0,9663
+productos quimicos,Engrudo,6,17,0,13,4.0,28
+productos quimicos,Específicos veterinarios,67,1060,482,561,17.0,3172
+productos quimicos,Fósforos,9,2015,117,1898,,3205
+productos quimicos,Fuegos artificiales (pirotecnia),30,109,2,91,16.0,159
+productos quimicos,"Fungicidas, insecticidas fluidos desinfec- tantes",124,1335,322,968,45.0,2483
+productos quimicos,Gases comprimidos licuados,28,1061,863,196,2.0,3581
+productos quimicos,"Jabón, excepto el de tocador",242,4365,886,3368,111.0,11405
+productos quimicos,"Perfumes artículos para igiene to- cador, .incluso esencias extractos al- co ólicos",248,4804,1656,3068,80.0,12727
+productos quimicos,I \ DUSTRIAS i de Preparaciones farmacéuticas especiali- dades medicinales,295,11058,5262,5752,44.0,35823
+productos quimicos,Preparaciones para limpiar pulir,20,316,28,287,1.0,564
+productos quimicos,"Sal, molienda",23,300,59,232,9.0,634
+productos quimicos,"Sebo grasa animales, preparación de uesos",91,1541,125,1394,22.0,3308
+productos quimicos,Substancias explosivas cápsulas o cartu- c os cargados,12,731,48,680,3.0,1248
+productos quimicos,"Substancias productos químicos far- macéuticos, no mencionados especial- mente",362,8692,1594,6930,168.0,25930
+productos quimicos,Tinta para escribir,11,336,108,225,3.0,798
+productos quimicos,Tintas para imprenta,22,324,132,186,6.0,1203
+productos quimicos,Tintas pomadas para calzado,34,205,34,159,12.0,245
+productos quimicos,"Velas de estearina, parafina, etcétera",26,321,39,277,5.0,582
+derivados del petroleo,"Aceites minerales grasas para lubrica- ción, otros derivados del petróleo, no comprendidos los preparados en refine- rías de petróleo",29,904,178,720,6.0,2638
+derivados del petroleo,"Petróleo, refinerías",18,4661,993,3668,,18831
+caucho,"Calzado de cauc o, con tela a otras mate- rias",10,2106,132,1974,,3678
+caucho,Cubiertas cámaras para automotores,5,2730,383,2347,,8803
+caucho,Varios,116,3277,329,2931,17.0,6613
+cuero,"Arneses, guarniciones, valijas, baúles. etcé- tera",757,4635,506,3880,249.0,8227
+cuero,Calzado,1312,26889,2096,24324,469.0,67304
+cuero,Carteras para mujer,196,2412,209,2171,32.0,4910
+cuero,Correas de suela para transmisiones,15,165,21,144,,386
+cuero,"Cueros pieles curtido, teñido apresto",399,12267,1032,11119,116.0,22582
+cuero,Guantes,68,1183,119,1032,32.0,3331
+cuero,Reparación de calzado,1233,1438,37,1062,339.0,1505
+cuero,Saladeros peladeros de cueros,309,2104,119,1899,86.0,3887
+cuero,Varios,75,486,65,396,25.0,1229
+"piedras, vidrio y ceramica",Alfarería cerámica,239,6769,328,6353,88.0,11695
+"piedras, vidrio y ceramica","Artículos de cemento fibrocemento tan- ques, piletas, macetas, etcétera",219,3584,254,3290,40.0,7532
+"piedras, vidrio y ceramica","Cal, elaboración**",112,992,62,892,38.0,1725
+"piedras, vidrio y ceramica","Cal, molienda e idratación",25,328,36,290,2.0,656
+"piedras, vidrio y ceramica",Cemento portland blanco,13,4875,494,4381,,13702
+"piedras, vidrio y ceramica","Diversos minerales piedras, molienda otras operaciones",122,1842,274,1555,13.0,3861
+"piedras, vidrio y ceramica","Esculturas, molduras otros artículos de eso",50,289,15,266,8.0,379
+"piedras, vidrio y ceramica","Espejos, incluso biselado, tallado otras operaciones",167,1197,172,994,31.0,2662
+"piedras, vidrio y ceramica","Ladrillos de máquina otros, refractarios o no",43,1750,134,1615,1.0,3866
+"piedras, vidrio y ceramica","1\ DL STfIAS , Número de estabieci- I mientos I i Ladrillos producidos en hornos y polvo de ladrillos",3650,16303,97,14376,1830.0,19869
+"piedras, vidrio y ceramica","Mármol, granito y otras piedras, corte, ta-1 liado, etcétera",354,2416,165,2178,73.0,5927
+"piedras, vidrio y ceramica",2M osaicos,1174,8207,345,7567,295.0,14598
+"piedras, vidrio y ceramica","Otros artículos de piedra, tierra, vidrio, i etcétera",42,440,66,361,13.0,940
+"piedras, vidrio y ceramica","Vidrios y cristalerías, en diversas formas",152,15632,851,14745,36.0,35209
+"piedras, vidrio y ceramica",Vitraux dart,18,101,15,83,3.0,238
+"metales, exclusive maquinaria","Alambre, trefilación, galvanización y otras operaciones",61,1258,160,1092,6.0,3406
+"metales, exclusive maquinaria","Alhajas, relojes y otros artículos de meta-i los preciosos, elaboración y reparación efectuadas en talleres de joyería y relo- jería",988,5503,655,4590,258.0,10746
+"metales, exclusive maquinaria","Artefactos y artículos diversos, de broncei y otros metales no ferrosos",251,4067,338,3670,59.0,7898
+"metales, exclusive maquinaria","Artículos de hierro con o sin parte de otros metales, no mencionados especialmente",636,12241,1404,10741,96.0,27081
+"metales, exclusive maquinaria","Artículos de hojalata, hierro, zinc, eteé-l lera, incluso la fabricación de envases,l, elaborados en establecimientos llama- dos hojalaterías, mecánicas o no, plome- rías, etcétera, comprendida la cromoli-1 tografía sobre metales",778,8482,503,7749,230.0,16013
+"metales, exclusive maquinaria","Artículos rurales (molinos de viento, tan- ques, bebederos, portones, tranqueras1 bretes, tejidos de alambre, etcétera)",189,780,65,639,76.0,1475
+"metales, exclusive maquinaria",Básculas y balanzas,69,982,118,850,14.0,1897
+"metales, exclusive maquinaria","Balones, tornillos, remaches, clavos . . . . i",82,2176,300,1864,12.0,5649
+"metales, exclusive maquinaria","Cajas fuertes, muebles metálicos, eteé-1 tera",97,2183,265,1892,26.0,4852
+"metales, exclusive maquinaria",Camas de hierro y bronce y elásticos para las mismas,232,1303,118,1116,69.0,2351
+"metales, exclusive maquinaria",Caños de hierro y acero,48,1527,322,1204,1.0,3549
+"metales, exclusive maquinaria","Cobre, bronce y otros metales no ferrosos, elaboración y reparación de diversos ar- títulos efectuados en talleres llamados t ,roncertas I",190,4298,538,3738,22.0,8274
+"metales, exclusive maquinaria","Cobre y bronce y otros metales no ferro- sos, fundición y elaboración en diversas, formas",182,4480,394,4059,27.0,11443
+"metales, exclusive maquinaria","Cocinas y otros artefactos análogos, excln-, yendo los eléctricos",171,4292,594,3673,25.0,9315
+"metales, exclusive maquinaria","Grabado, cincelado, repujado y estampa- do sobre metales, incluso la fabricación de medallas",113,984,99,866,19.0,1929
+"metales, exclusive maquinaria","Herrajes y guarniciones para puertas, ven- tanas, muebles, etcétera",130,2905,249,2637,19.0,4930
+"metales, exclusive maquinaria","Ilierro, acero y otros metales, fundición yi elaboración en formas y artículos diver sos Í",271,21543,2691,18826,26.0,60552
+"metales, exclusive maquinaria","Ilierro, galvanización",15,387,53,334,,1075
+"metales, exclusive maquinaria",hierro trabajado en diversas formas en tu- lleres llamados herrerías,1013,1147,5,848,294.0,1366
+"metales, exclusive maquinaria","Niquelado, cromado, plateado y otras ope-i raciones similares sobre metales",250,1027,65,912,50.0,2036
+"metales, exclusive maquinaria","estableci- mientos Orfebrería, platería, metal blanco, peltre y demás aleaciones, elaboración de ar- tículos de menaje y otros",170,2597,209,2349,39.0,5494
+"metales, exclusive maquinaria","Plomo, estaño y otros metales no ferrosos, con exclusión.de cobre y bronce, fundi- ción y elaboración en formas diversas",107,3813,397,3397,19.0,8981
+"metales, exclusive maquinaria","Plomo, estaño y otros metales no ferrosos, fundición de sus minerales",9,724,79,645,,2015
+"metales, exclusive maquinaria","Puertas, ventanas, celosías y `otros artícu- los para construcción",1063,5176,293,4669,214.0,9709
+"metales, exclusive maquinaria","Trabajos efectuados en talleres mecánicos, incluso producción de algunos artículos o repuestos (no comprende talleres me- cánicos de automóviles)",1856,9880,639,8786,455.0,22202
+vehiculos y maquinaria,Astilleros y talleres navales,198,9456,889,8525,42.0,35790
+vehiculos y maquinaria,Ascensores,31,956,74,877,5.0,2777
+vehiculos y maquinaria,Automóviles y camiones armado y fabri- cación de carrocerías,124,4087,456,3592,39.0,9137
+vehiculos y maquinaria,"Bicicletas, triciclos, etcétera, fabricación, armado y reparación",617,1287,147,969,171.0,1830
+vehiculos y maquinaria,"Carros y carruajes construcción y repa- ración, incluso las herrerías y carpinte- rías rurales",2924,5240,149,3854,1237.0,6533
+vehiculos y maquinaria,"Máquinas y motores, exclusive los eléctri- cos construcción, armado y reparación, incluso la fabricación de repuestos",912,18348,2278,15910,160.0,44235
+vehiculos y maquinaria,Talleres de ferrocarriles,74,25209,2916,22293,,81307
+vehiculos y maquinaria,Talleres de tranvías,9,4133,38,4095,,11362
+vehiculos y maquinaria,"Talleres mecánicos para automóviles, óm- nibus, micro-ómnibus, y fabricación de repuestos (incluye talleres de vulcani- zación)",7397,34490,3900,29086,1504.0,62578
+maquinaria y aparatos electricos,"Acumuladores, pilas y baterías",155,944,152,768,24.0,2087
+maquinaria y aparatos electricos,Artículos y aparatos diversos para electri- cidad,260,9180,1687,7450,43.0,24219
+maquinaria y aparatos electricos,"Instalaciones eléctricas, incluso reparacio- nes",387,1004,100,783,121.0,1675
+maquinaria y aparatos electricos,Lámparas y tubos para electricidad,14,562,100,459,3.0,1431
+maquinaria y aparatos electricos,"Motores eléctricos, construcción y repara- ción, incluso la fabricación de repuestos",319,2438,194,2201,43.0,5434
+maquinaria y aparatos electricos,"Radiofonía armado, construcción y repa- ración de aparatos, incluso la fabrica- ción de repuestos",628,5430,1098,4140,192.0,12513
+varios,"Baúles, valijas, etcétera, de fibra o de ma- dera y otros materiales, menos cuero",31,306,31,265,10.0,506
+varios,"Botones, boquillas, peines y otros artícu- los de galalita, bakelita, ebonita, celu- loide, hueso, asta, etcétera",182,5652,356,5246,50.0,8936
+varios,"Escobas, plumeros, brochas, cepillos, pin- celes",473,2781,165,2438,178.0,3627
+varios,estableci- mientos Estuches de toda clase,73,641,40,569,32.0,1048
+varios,Hielo,350,3078,367,2605,106.0,6183
+varios,"Hormas, encopias, sacabocados, etcétera, para calzado",87,768,51,690,27.0,1456
+varios,Instrumentos musicales construcción yi reparación Í,71,409,39,351,19.0,676
+varios,Juguetes i,259,3529,203,3181,145.0,4325
+varios,"Letreros, carteles, afficlies, (le toda clase,1 i:scluso los luminosos",153,1767,350,1395,22.0,3633
+varios,Optica y copia de planos,189,1818,682,1107,29.0,3532
+varios,Películas cinematográficas,22,1537,841,695,1.0,8765
+varios,"Teñido, limpieza y lavado y planchado dei ropas talleres de compostura de son-, breros, etcétera Í",1750,9481,515,7756,1210.0,12862
+varios,Varios,675,5988,826,4984,178.0,12728
