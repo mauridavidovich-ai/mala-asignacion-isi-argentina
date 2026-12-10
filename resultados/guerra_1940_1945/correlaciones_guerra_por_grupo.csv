@@ -1,0 +1,6 @@
+variable,correlacion_de_rangos,p,grupos
+establecimientos 1935-46,0.333,0.349,10
+obreros 1935-46,-0.103,0.785,10
+obreros por establecimiento 1935-46,-0.406,0.247,10
+ANTES: establecimientos 1914-35,-0.079,0.838,10
+DESPUES: establecimientos 1946-53,0.515,0.133,10

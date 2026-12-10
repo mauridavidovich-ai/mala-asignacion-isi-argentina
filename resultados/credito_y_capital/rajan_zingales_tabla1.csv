@@ -1,0 +1,37 @@
+ciiu_rev2,sector,fin_ext,fin_ext_maduras,fin_ext_jovenes,inversion
+311,Alimentos,0.14,-0.05,0.66,0.26
+313,Bebidas,0.08,-0.15,0.63,0.26
+314,Tabaco,-0.45,-0.38,,0.23
+321,Textiles,0.4,0.14,0.66,0.25
+3211,Hilanderia,-0.09,,,0.16
+322,Confecciones,0.03,-0.02,0.27,0.31
+323,Cuero,-0.14,-1.33,,0.21
+324,Calzado,-0.08,-0.57,0.65,0.25
+331,Madera,0.28,0.25,0.34,0.26
+332,Muebles,0.24,0.33,0.68,0.25
+341,Papel y productos,0.18,0.1,0.57,0.24
+3411,Pasta y papel,0.15,0.13,0.22,0.2
+342,Imprenta,0.2,0.14,0.6,0.39
+3511,Quimicos basicos,0.25,0.08,0.79,0.3
+3513,Resinas sinteticas,0.16,-0.23,0.79,0.3
+352,Otros quimicos,0.22,-0.18,1.35,0.31
+3522,Medicamentos,1.49,0.03,2.06,0.44
+353,Refinerias,0.04,-0.02,0.85,0.22
+354,Derivados del petroleo y carbon,0.33,0.16,-0.26,0.23
+355,Caucho,0.23,-0.12,0.5,0.28
+356,Plasticos,1.14,,1.14,0.44
+361,Loza y porcelana,-0.15,,,0.2
+362,Vidrio,0.53,0.03,1.52,0.28
+369,Otros minerales no metalicos,0.06,0.15,-0.03,0.21
+371,Hierro y acero,0.09,0.09,0.26,0.18
+372,Metales no ferrosos,0.01,0.07,0.46,0.22
+381,Productos metalicos,0.24,0.04,0.87,0.29
+382,Maquinaria,0.45,0.22,0.75,0.29
+3825,Maquinas de oficina,1.06,0.26,1.16,0.6
+383,Maquinaria electrica,0.77,0.23,1.22,0.38
+3832,Radio y comunicaciones,1.04,0.39,1.35,0.42
+384,Equipo de transporte,0.31,0.16,0.58,0.31
+3841,Astilleros,0.46,0.04,1.05,0.43
+3843,Automotores,0.39,0.11,0.76,0.32
+385,Instrumentos,0.96,0.19,1.63,0.45
+390,Otras industrias,0.47,-0.05,0.8,0.37

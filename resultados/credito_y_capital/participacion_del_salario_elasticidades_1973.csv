@@ -1,0 +1,22 @@
+muestra,variable,elasticidad,ee,elasticidad_sin_ponderar,ee_sin_ponderar,filas,ramas
+todas las escalas,valor agregado por ocupado,0.1833,0.0193,0.1677,0.014,952,146
+todas las escalas,sueldos y salarios por remunerado,0.051,0.0272,-0.0819,0.0229,952,146
+todas las escalas,remuneracion total por remunerado,0.0384,0.0248,-0.0736,0.021,952,146
+todas las escalas,remunerados sobre ocupados,0.2562,0.0523,0.4603,0.0291,952,146
+todas las escalas,participacion de la remuneracion en el valor agregado,0.1113,0.0374,0.219,0.0185,952,146
+todas las escalas,"participacion, imputando remuneracion a duenios y familiares",-0.1449,0.0291,-0.2413,0.0219,952,146
+todas las escalas,excedente por ocupado,0.1321,0.034,0.0876,0.022,952,146
+11 ocupados y mas,valor agregado por ocupado,0.1603,0.0369,0.1755,0.0209,642,128
+11 ocupados y mas,sueldos y salarios por remunerado,0.1617,0.0316,0.1503,0.0314,642,128
+11 ocupados y mas,remuneracion total por remunerado,0.1354,0.0228,0.1357,0.0193,642,128
+11 ocupados y mas,remunerados sobre ocupados,0.0311,0.0045,0.0485,0.0023,642,128
+11 ocupados y mas,participacion de la remuneracion en el valor agregado,0.0062,0.044,0.0087,0.0221,642,128
+11 ocupados y mas,"participacion, imputando remuneracion a duenios y familiares",-0.025,0.041,-0.0398,0.0222,642,128
+11 ocupados y mas,excedente por ocupado,0.1438,0.0611,0.1357,0.0402,642,128
+51 ocupados y mas,valor agregado por ocupado,0.1526,0.06,0.1405,0.0382,276,80
+51 ocupados y mas,sueldos y salarios por remunerado,0.1766,0.0694,0.2,0.1108,276,80
+51 ocupados y mas,remuneracion total por remunerado,0.1639,0.092,0.1287,0.0937,276,80
+51 ocupados y mas,remunerados sobre ocupados,0.0109,0.0028,0.0162,0.0019,276,80
+51 ocupados y mas,participacion de la remuneracion en el valor agregado,0.0222,0.1143,0.0044,0.0967,276,80
+51 ocupados y mas,"participacion, imputando remuneracion a duenios y familiares",0.0112,0.1126,-0.0118,0.0966,276,80
+51 ocupados y mas,excedente por ocupado,0.1534,0.1006,0.0927,0.082,276,80

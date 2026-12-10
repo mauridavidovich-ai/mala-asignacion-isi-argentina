@@ -1,0 +1,10 @@
+muestra,valor_agregado_por_ocupado,ee_valor_agregado_por_ocupado,remuneracion_por_ocupado,ee_remuneracion_por_ocupado,produccion_por_ocupado,ee_produccion_por_ocupado,valor_agregado_sobre_produccion,ee_valor_agregado_sobre_produccion
+"1973, 11 y mas",0.187,0.037,0.157,0.027,,,,
+"1984, 11 y mas",0.313,0.065,0.234,0.019,0.275,0.058,0.039,0.022
+"1993, 11 y mas (15 divisiones completas)",0.067,0.024,0.234,0.015,0.127,0.037,-0.06,0.021
+"1973, 11 y mas, divisiones 33, 34, 36 y 37",0.263,0.021,0.201,0.028,,,,
+"1984, 11 y mas, divisiones 33, 34, 36 y 37",0.284,0.023,0.252,0.02,0.252,0.027,0.033,0.018
+"1993, 11 y mas, divisiones 33, 34, 36 y 37",0.067,0.065,0.258,0.044,0.115,0.039,-0.048,0.044
+"1973, todas las clases",0.23,0.029,0.292,0.029,,,,
+"1984, todas las clases",0.336,0.03,0.336,0.016,0.309,0.028,0.027,0.015
+"1993, todas las clases",0.151,0.02,0.403,0.033,0.196,0.028,-0.045,0.015

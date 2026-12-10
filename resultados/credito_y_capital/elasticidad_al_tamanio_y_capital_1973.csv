@@ -1,0 +1,13 @@
+muestra,regresion,filas,ramas,coef_ls,ee_ls,coef_lk,ee_lk,coef_lw,ee_lw
+todas las escalas,valor agregado por ocupado sobre tamanio,1001,147,0.1789,0.0198,,,,
+todas las escalas,fuerza motriz por ocupado sobre tamanio,1001,147,-0.0594,0.0225,,,,
+todas las escalas,valor agregado por ocupado sobre tamanio y fuerza motriz,1001,147,0.1841,0.0208,0.0877,0.0484,,
+todas las escalas,salario por remunerado sobre tamanio,950,146,0.0612,0.0277,,,,
+todas las escalas,valor agregado por ocupado sobre tamanio (muestra con salario),950,146,0.1789,0.0201,,,,
+todas las escalas,"valor agregado por ocupado sobre tamanio, fuerza motriz y salario",950,146,0.1828,0.0207,0.0811,0.0476,0.0165,0.0265
+solo 11 ocupados y mas,valor agregado por ocupado sobre tamanio,643,128,0.1518,0.0394,,,,
+solo 11 ocupados y mas,fuerza motriz por ocupado sobre tamanio,643,128,-0.0285,0.0381,,,,
+solo 11 ocupados y mas,valor agregado por ocupado sobre tamanio y fuerza motriz,643,128,0.1535,0.0406,0.0611,0.0696,,
+solo 11 ocupados y mas,salario por remunerado sobre tamanio,641,128,0.1828,0.0402,,,,
+solo 11 ocupados y mas,valor agregado por ocupado sobre tamanio (muestra con salario),641,128,0.1519,0.0396,,,,
+solo 11 ocupados y mas,"valor agregado por ocupado sobre tamanio, fuerza motriz y salario",641,128,0.1536,0.0414,0.0608,0.0683,0.0004,0.0307

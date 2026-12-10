@@ -1,0 +1,7 @@
+variable,medida,sectores,correlacion_de_rangos,p
+pend_va,m,13,0.2582,0.3925
+pend_va,m2,13,0.3516,0.2384
+pend_salario,m,13,0.2637,0.3839
+pend_salario,m2,13,0.4835,0.0977
+pend_hp,m,13,-0.1099,0.723
+pend_hp,m2,13,-0.0714,0.8216

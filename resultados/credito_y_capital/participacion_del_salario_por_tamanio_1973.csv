@@ -1,0 +1,6 @@
+tamanio,participacion_bruta,participacion_con_imputacion,remunerados_sobre_ocupados,personal_miles,participacion_mismas_ramas
+hasta 10,0.2362,0.5706,0.4139,201.323,0.262
+11 a 50,0.3459,0.3844,0.8997,198.914,0.35
+51 a 100,0.334,0.3447,0.9687,103.127,0.3602
+101 a 300,0.34,0.3438,0.9889,179.506,0.3756
+mas de 300,0.3502,0.3504,0.9992,266.715,0.3971

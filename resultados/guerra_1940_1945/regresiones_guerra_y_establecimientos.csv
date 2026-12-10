@@ -1,0 +1,6 @@
+variable,ramas,grupos,coef,ee,p
+establecimientos 1935-46,59,10,0.0393,0.2785,0.8926
+obreros 1935-46,58,10,-0.0208,0.157,0.9238
+obreros por establecimiento 1935-46,58,10,-0.0304,0.125,0.8691
+ANTES: establecimientos 1914-35,49,10,-0.4042,0.3342,0.2422
+DESPUES: establecimientos 1946-53,63,10,0.2653,0.0691,0.0332

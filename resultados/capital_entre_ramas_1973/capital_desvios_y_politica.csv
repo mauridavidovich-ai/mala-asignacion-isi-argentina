@@ -1,0 +1,9 @@
+variable,contra,correlacion_de_rangos,p,industrias
+desvio_capital_por_salario_hp,proteccion_1969,-0.0352,0.864,26
+desvio_capital_por_salario_hp,insumo_importado_1950,-0.1008,0.6211,26
+desvio_energia_por_salario,proteccion_1969,-0.1098,0.59,26
+desvio_energia_por_salario,insumo_importado_1950,-0.2452,0.2268,26
+desvio_producto_por_capital_hp,proteccion_1969,0.0065,0.9755,26
+desvio_producto_por_capital_hp,insumo_importado_1950,0.0209,0.919,26
+desvio_producto_por_ocupado,proteccion_1969,-0.1481,0.4685,26
+desvio_producto_por_ocupado,insumo_importado_1950,-0.0977,0.6352,26

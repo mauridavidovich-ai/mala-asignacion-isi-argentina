@@ -1,0 +1,19 @@
+muestra,y,x,controles,ef_division,n,coef,ee,t,spearman
+todas,brecha,lexp,-,False,81,-0.0005,0.0945,-0.0052,-0.0495
+todas,brecha,lexp,ltam,True,81,0.0561,0.0948,0.5919,-0.0495
+todas,pendiente,lexp,-,False,142,0.0474,0.0633,0.7488,-0.0818
+todas,pendiente,lexp,ltam,True,142,-0.0063,0.0561,-0.1128,-0.0818
+todas,brecha_sal,lexp,-,False,79,-0.0751,0.0508,-1.479,-0.0161
+todas,brecha_sal,lexp,ltam,True,79,-0.0314,0.0432,-0.7272,-0.0161
+todas,part_chico,lexp,-,False,157,-10.2308,3.427,-2.9853,-0.2304
+todas,part_chico,lexp,ltam,True,157,-2.9293,2.5243,-1.1605,-0.2304
+todas,lexp,ltam,-,False,157,0.241,0.0828,2.9112,0.2331
+sin alimentos,brecha,lexp,-,False,63,0.1957,0.1189,1.6457,0.0296
+sin alimentos,brecha,lexp,ltam,True,63,0.2309,0.1414,1.6336,0.0296
+sin alimentos,pendiente,lexp,-,False,115,0.158,0.0847,1.8641,-0.0185
+sin alimentos,pendiente,lexp,ltam,True,115,0.1097,0.0784,1.3989,-0.0185
+sin alimentos,brecha_sal,lexp,-,False,63,-0.0612,0.0808,-0.7574,-0.0263
+sin alimentos,brecha_sal,lexp,ltam,True,63,-0.0752,0.0473,-1.5897,-0.0263
+sin alimentos,part_chico,lexp,-,False,127,-8.4811,5.2374,-1.6193,-0.1837
+sin alimentos,part_chico,lexp,ltam,True,127,-0.4675,2.3801,-0.1964,-0.1837
+sin alimentos,lexp,ltam,-,False,127,0.1148,0.0836,1.3736,0.1832

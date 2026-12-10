@@ -1,0 +1,33 @@
+anio,unidad,muestra,efectos_fijos_de_grupo,ponderado,elasticidad,ee,n
+1935,rubros,todas,True,True,0.043,0.026,186
+1935,rubros,todas,True,False,0.026,0.027,186
+1935,rubros,todas,False,True,0.05,0.029,186
+1935,rubros,todas,False,False,0.039,0.025,186
+1935,rubros,sin confección,True,True,0.073,0.017,173
+1935,rubros,sin confección,True,False,0.039,0.022,173
+1935,rubros,sin confección,False,True,0.064,0.027,173
+1935,rubros,sin confección,False,False,0.047,0.021,173
+1946,ramas,todas,True,True,0.057,0.016,200
+1946,ramas,todas,True,False,0.08,0.019,200
+1946,ramas,todas,False,True,0.055,0.017,200
+1946,ramas,todas,False,False,0.071,0.016,200
+1946,ramas,sin confección,True,True,0.061,0.017,175
+1946,ramas,sin confección,True,False,0.086,0.018,175
+1946,ramas,sin confección,False,True,0.069,0.018,175
+1946,ramas,sin confección,False,False,0.086,0.014,175
+1973,ramas con todas las filas controladas,todas,True,True,0.076,0.026,85
+1973,ramas con todas las filas controladas,todas,True,False,0.079,0.023,85
+1973,ramas con todas las filas controladas,todas,False,True,0.121,0.036,85
+1973,ramas con todas las filas controladas,todas,False,False,0.102,0.021,85
+1973,ramas con todas las filas controladas,sin confección,True,True,0.075,0.026,83
+1973,ramas con todas las filas controladas,sin confección,True,False,0.08,0.023,83
+1973,ramas con todas las filas controladas,sin confección,False,True,0.115,0.035,83
+1973,ramas con todas las filas controladas,sin confección,False,False,0.101,0.021,83
+1973,"ramas, filas controladas",todas,True,True,0.079,0.012,156
+1973,"ramas, filas controladas",todas,True,False,0.086,0.014,156
+1973,"ramas, filas controladas",todas,False,True,0.091,0.015,156
+1973,"ramas, filas controladas",todas,False,False,0.1,0.014,156
+1973,"ramas, filas controladas",sin confección,True,True,0.075,0.012,151
+1973,"ramas, filas controladas",sin confección,True,False,0.085,0.014,151
+1973,"ramas, filas controladas",sin confección,False,True,0.084,0.015,151
+1973,"ramas, filas controladas",sin confección,False,False,0.097,0.014,151

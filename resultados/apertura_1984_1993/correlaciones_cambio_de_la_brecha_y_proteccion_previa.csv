@@ -1,0 +1,16 @@
+variable,exposicion,divisiones,correlacion_de_rangos,p
+cambio de la pendiente 1973-1984,proteccion nominal de 1969,9,0.15,0.7081
+cambio de la pendiente 1973-1984,arancel legal de octubre de 1976,6,0.5429,0.2972
+cambio de la pendiente 1973-1984,arancel legal de diciembre de 1977,6,0.1429,0.8028
+"cambio 1984-1993, divisiones completas",proteccion nominal de 1969,8,0.0,1.0
+"cambio 1984-1993, divisiones completas",arancel legal de octubre de 1976,6,-0.2571,0.6583
+"cambio 1984-1993, divisiones completas",arancel legal de diciembre de 1977,6,-0.0286,1.0
+"cambio 1984-1993, todas las celdas",proteccion nominal de 1969,8,-0.3095,0.4618
+"cambio 1984-1993, todas las celdas",arancel legal de octubre de 1976,6,-0.2571,0.6583
+"cambio 1984-1993, todas las celdas",arancel legal de diciembre de 1977,6,-0.0286,1.0
+"cambio 1984-1993 menos cambio 1973-1984, divisiones completas",proteccion nominal de 1969,8,-0.1667,0.7033
+"cambio 1984-1993 menos cambio 1973-1984, divisiones completas",arancel legal de octubre de 1976,6,-0.6,0.2417
+"cambio 1984-1993 menos cambio 1973-1984, divisiones completas",arancel legal de diciembre de 1977,6,-0.2,0.7139
+"cambio 1984-1993 menos cambio 1973-1984, todas las celdas",proteccion nominal de 1969,8,-0.4048,0.3268
+"cambio 1984-1993 menos cambio 1973-1984, todas las celdas",arancel legal de octubre de 1976,6,-0.6,0.2417
+"cambio 1984-1993 menos cambio 1973-1984, todas las celdas",arancel legal de diciembre de 1977,6,-0.2,0.7139

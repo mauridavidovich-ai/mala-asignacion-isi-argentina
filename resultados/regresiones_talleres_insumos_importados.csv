@@ -1,0 +1,12 @@
+especificacion,dependiente,ramas,grupos,coef_m,ee_m,p_m,coef_ltam46,ee_ltam46,p_ltam46,coef_cierre,ee_cierre,p_cierre,coef_imp_ins,ee_imp_ins,p_imp_ins
+"1 establecimientos 1946-53, solo insumos importados",d_estab,69,15,2.9502,1.3052,0.1382,,,,,,,,,
+"2 idem, con tamanio medio de 1946",d_estab,69,15,2.8785,1.2919,0.1336,-0.0322,0.0267,0.2067,,,,,,
+"3 idem, con cierre de importaciones competidoras",d_estab,63,10,3.2713,1.3872,0.1484,,,,0.155,0.0988,0.0859,,,
+"4 idem, con cierre y tamanio",d_estab,63,10,3.2495,1.528,0.1777,-0.0034,0.032,0.8887,0.1542,0.0998,0.0879,,,
+5 ocupados 1946-53,d_ocup,69,15,3.1789,1.705,0.1354,,,,,,,,,
+6 tamanio medio 1946-53,d_tam,69,15,0.2288,1.6417,0.8965,,,,,,,,,
+7 PLACEBO establecimientos 1935-46,d_estab_3546,65,15,0.8684,1.785,0.6434,,,,,,,,,
+8 establecimientos 1953-63,d_estab_5363,69,15,6.2989,2.4777,0.0179,,,,,,,,,
+"9 PLACEBO establecimientos 1935-46, con cierre",d_estab_3546,59,10,0.6824,2.0529,0.7812,,,,0.2299,0.2422,0.3242,,,
+"10 establecimientos 1946-53, sin tabaco ni combustibles",d_estab,67,13,3.2682,1.3723,0.1309,,,,,,,,,
+"11 establecimientos 1946-53, importaciones sobre insumos totales",d_estab,69,15,,,,,,,,,,1.6991,0.7286,0.1531

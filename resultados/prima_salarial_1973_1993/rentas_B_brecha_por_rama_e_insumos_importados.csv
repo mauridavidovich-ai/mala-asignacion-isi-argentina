@@ -1,0 +1,25 @@
+muestra,variable,medida,ponderado,coef,ee,p,ramas,sectores
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del valor agregado por ocupado al tamanio,importaciones sobre produccion,True,0.6697,0.4711,0.3486,128,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del valor agregado por ocupado al tamanio,importaciones sobre produccion,False,0.0993,0.379,0.8176,128,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del valor agregado por ocupado al tamanio,importaciones sobre insumos,True,0.2461,0.339,0.5996,128,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del valor agregado por ocupado al tamanio,importaciones sobre insumos,False,-0.0013,0.2384,0.9968,128,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del salario al tamanio,importaciones sobre produccion,True,2.7665,0.6026,0.0166,61,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del salario al tamanio,importaciones sobre produccion,False,4.2646,2.1394,0.1414,61,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del salario al tamanio,importaciones sobre insumos,True,1.7255,0.3242,0.0254,61,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad del salario al tamanio,importaciones sobre insumos,False,2.3176,0.9959,0.0898,61,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre produccion,True,-0.4192,0.5466,0.509,126,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre produccion,False,-0.8838,0.5251,0.2422,126,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre insumos,True,-0.1256,0.2473,0.6213,126,13
+ramas con pendiente estimada (sin tabaco ni refinacion de petroleo),elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre insumos,False,-0.5718,0.2311,0.1377,126,13
+solo las ramas con pendiente del salario,elasticidad del valor agregado por ocupado al tamanio,importaciones sobre produccion,True,0.87,0.6098,0.3821,61,13
+solo las ramas con pendiente del salario,elasticidad del valor agregado por ocupado al tamanio,importaciones sobre produccion,False,0.3844,0.5148,0.5767,61,13
+solo las ramas con pendiente del salario,elasticidad del valor agregado por ocupado al tamanio,importaciones sobre insumos,True,0.318,0.4162,0.5776,61,13
+solo las ramas con pendiente del salario,elasticidad del valor agregado por ocupado al tamanio,importaciones sobre insumos,False,0.1778,0.3154,0.6646,61,13
+solo las ramas con pendiente del salario,elasticidad del salario al tamanio,importaciones sobre produccion,True,2.7665,0.6026,0.0166,61,13
+solo las ramas con pendiente del salario,elasticidad del salario al tamanio,importaciones sobre produccion,False,4.2646,2.1394,0.1414,61,13
+solo las ramas con pendiente del salario,elasticidad del salario al tamanio,importaciones sobre insumos,True,1.7255,0.3242,0.0254,61,13
+solo las ramas con pendiente del salario,elasticidad del salario al tamanio,importaciones sobre insumos,False,2.3176,0.9959,0.0898,61,13
+solo las ramas con pendiente del salario,elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre produccion,True,-0.027,0.4973,0.9558,61,13
+solo las ramas con pendiente del salario,elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre produccion,False,0.303,0.5106,0.6672,61,13
+solo las ramas con pendiente del salario,elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre insumos,True,0.0309,0.2529,0.9077,61,13
+solo las ramas con pendiente del salario,elasticidad de la fuerza motriz por ocupado al tamanio,importaciones sobre insumos,False,0.161,0.2872,0.6838,61,13

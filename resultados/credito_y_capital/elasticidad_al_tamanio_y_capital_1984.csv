@@ -1,0 +1,7 @@
+muestra,regresion,celdas,coef_ls,ee_ls,coef_lk,ee_lk
+los cinco tamanios,valor agregado por ocupado sobre tamanio,45,0.3358,0.0302,,
+los cinco tamanios,fuerza motriz por ocupado sobre tamanio,45,0.1803,0.0469,,
+los cinco tamanios,valor agregado por ocupado sobre tamanio y fuerza motriz,45,0.278,0.0257,0.3203,0.1937
+solo 11 ocupados y mas,valor agregado por ocupado sobre tamanio,27,0.3133,0.0649,,
+solo 11 ocupados y mas,fuerza motriz por ocupado sobre tamanio,27,0.1973,0.0657,,
+solo 11 ocupados y mas,valor agregado por ocupado sobre tamanio y fuerza motriz,27,0.237,0.0627,0.3866,0.4043

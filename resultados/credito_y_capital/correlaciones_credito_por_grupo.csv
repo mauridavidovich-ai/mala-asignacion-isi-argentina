@@ -1,0 +1,6 @@
+variable,correlacion_de_rangos,p,grupos
+establecimientos 1946-53,0.587,0.048,12
+ocupados 1946-53,0.35,0.269,12
+ocupados por establecimiento 1946-53,-0.098,0.766,12
+ANTES: establecimientos 1935-46,0.119,0.718,12
+tamanio medio de 1946 (nivel),-0.552,0.065,12

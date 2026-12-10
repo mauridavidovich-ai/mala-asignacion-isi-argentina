@@ -1,0 +1,10 @@
+muestra,salario,ee_salario,valor_agregado_por_ocupado,ee_va,participacion_del_salario,ee_part,celdas,grupos
+"1973, 9 divisiones, 3 clases de 11 y mas",0.1565,0.0269,0.1871,0.0368,-0.0306,0.0277,27,9
+"1984, 9 divisiones, 3 clases de 11 y mas",0.2344,0.0193,0.3133,0.0649,-0.0789,0.0565,27,9
+"1973, sin la division 39",0.1561,0.0271,0.1866,0.0371,-0.0305,0.028,24,8
+"1984, sin la division 39",0.2341,0.0195,0.3132,0.0657,-0.0791,0.0572,24,8
+"1993, divisiones Rev. 3 completas, 7 clases de 11 y mas",0.2344,0.015,0.0666,0.0236,0.1679,0.015,101,15
+"1993, todas las celdas con dato",0.2317,0.0139,0.0619,0.0237,0.1698,0.0165,124,21
+"1993, sumado a divisiones Rev. 2 (completas)",0.2466,0.0208,0.082,0.0273,0.1646,0.0093,55,8
+"1993, 11 y mas, salario por asalariado (completas)",0.2065,0.0145,0.0666,0.0236,0.1679,0.015,101,15
+"1993, todas las clases, salario por asalariado (completas)",0.17,0.0131,0.1511,0.0201,0.2521,0.0376,161,15

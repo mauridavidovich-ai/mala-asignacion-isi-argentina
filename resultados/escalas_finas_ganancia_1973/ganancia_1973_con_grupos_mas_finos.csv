@@ -1,0 +1,7 @@
+grupos,cantidad,ganancia,varianza_log_producto_por_ocupado,ganancia_pct,desvio
+"Toda la industria, 5 clases de tamaño",5,0.0612,0.1119,6.1239,0.3345
+"Toda la industria, 15 escalas",15,0.0854,0.1616,8.5408,0.402
+Entre ramas a cinco dígitos (sin tamaño),156,0.1155,0.2166,11.5537,0.4654
+"Toda la industria, celdas de rama por escala",1024,0.1796,0.33,17.9623,0.5744
+"Dentro de cada rama, 5 clases de tamaño",141,0.0341,0.0638,3.4129,0.2525
+"Dentro de cada rama, 15 escalas",149,0.0544,0.1029,5.4354,0.3208

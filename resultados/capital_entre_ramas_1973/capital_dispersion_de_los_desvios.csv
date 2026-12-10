@@ -1,0 +1,7 @@
+medida,desvio_estandar_ponderado
+desvio_producto_por_ocupado,0.3156
+desvio_producto_por_capital_hp,0.5811
+desvio_producto_por_energia,0.3849
+desvio_capital_por_salario_hp,0.5527
+desvio_energia_por_salario,0.3438
+correlacion entre el desvio con fuerza motriz y el desvio con energia (producto por capital),0.7222

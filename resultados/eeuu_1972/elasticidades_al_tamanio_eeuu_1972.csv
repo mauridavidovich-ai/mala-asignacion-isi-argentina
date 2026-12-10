@@ -1,0 +1,13 @@
+muestra,variable,elasticidad,ee,filas,industrias
+todas las clases,valor agregado por empleado,0.0369,0.0055,3616,449
+todas las clases,salario por empleado,0.0532,0.0051,3616,449
+todas las clases,participación del salario en el valor agregado,0.0163,0.0036,3616,449
+todas las clases,salario por hora de obrero,0.0582,0.0061,3579,449
+10 empleados y más,valor agregado por empleado,0.0464,0.0061,2963,449
+10 empleados y más,salario por empleado,0.0581,0.0058,2963,449
+10 empleados y más,participación del salario en el valor agregado,0.0117,0.0043,2963,449
+10 empleados y más,salario por hora de obrero,0.0641,0.0065,2948,449
+50 empleados y más,valor agregado por empleado,0.0536,0.0073,2112,449
+50 empleados y más,salario por empleado,0.0708,0.0069,2112,449
+50 empleados y más,participación del salario en el valor agregado,0.0172,0.0059,2112,449
+50 empleados y más,salario por hora de obrero,0.0776,0.0071,2112,449

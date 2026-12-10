@@ -1,0 +1,5 @@
+regresion,filas,sectores,coef_tamanio,ee_tamanio,coef_interaccion,ee_interaccion,p_interaccion
+valor agregado por ocupado: tamanio x financiamiento externo,984,33,0.1765,0.0286,0.0095,0.0491,0.8463
+valor agregado por ocupado: tamanio x inversion,984,33,0.1752,0.0913,0.0126,0.2835,0.9599
+fuerza motriz por ocupado: tamanio x financiamiento externo,984,33,-0.0621,0.0363,0.0115,0.0606,0.8503
+"valor agregado por ocupado, con fuerza motriz: tamanio x financiamiento externo",984,33,0.1819,0.0301,0.0085,0.0507,0.8641
