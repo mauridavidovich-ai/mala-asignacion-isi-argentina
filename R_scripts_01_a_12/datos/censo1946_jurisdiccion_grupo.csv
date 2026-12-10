@@ -1,0 +1,342 @@
+censo,jurisdiccion,grupo,estab,empleados,obreros,hp_primarios,hp_elec_comprada,va,corregido_a_mano
+1946,Capital Federal,alimentos,2406,10694,44192,14609,64200,399923,0
+1946,Capital Federal,tabaco,54,928,6530,533,3918,221863,1
+1946,Capital Federal,textiles,943,5423,58869,6088,65850,501605,0
+1946,Capital Federal,confecciones,5128,8900,34237,208,7393,391269,0
+1946,Capital Federal,madera,2659,1902,23456,1955,36890,148313,0
+1946,Capital Federal,papel,360,804,9566,797,10990,56457,0
+1946,Capital Federal,imprenta,1312,6212,25431,2385,25605,221235,0
+1946,Capital Federal,quimicos,863,8678,13123,2632,23046,230992,0
+1946,Capital Federal,petroleo,13,141,510,28,744,4756,0
+1946,Capital Federal,caucho,73,355,3307,115,9082,20548,0
+1946,Capital Federal,cuero,1982,3120,31453,1588,17713,217444,0
+1946,Capital Federal,piedras,775,864,9867,1043,13590,61346,0
+1946,Capital Federal,metales,3690,6531,49263,5479,72571,329940,0
+1946,Capital Federal,vehiculos,2120,3704,27778,2125,34633,214865,0
+1946,Capital Federal,electrica,702,2108,8786,169,9201,64411,0
+1946,Capital Federal,varios,2070,2955,18108,4478,22661,113301,0
+1946,Capital Federal,TOTAL MANUFACTURERAS,25150,63319,364476,44232,418087,3198268,1
+1946,Buenos Aires,alimentos,5199,10280,68577,78700,73606,543559,0
+1946,Buenos Aires,tabaco,7,15,177,0,30,2273,0
+1946,Buenos Aires,textiles,909,3410,52672,9259,60754,438283,0
+1946,Buenos Aires,confecciones,2088,774,6569,741,2643,43144,0
+1946,Buenos Aires,madera,2034,657,12671,4652,21548,60983,0
+1946,Buenos Aires,papel,84,419,5888,5985,15508,53947,0
+1946,Buenos Aires,imprenta,747,794,3152,22,2859,18967,0
+1946,Buenos Aires,quimicos,622,3418,14760,22143,28936,181409,0
+1946,Buenos Aires,petroleo,23,833,3068,33302,4814,109656,0
+1946,Buenos Aires,caucho,49,487,3923,1298,16057,40374,0
+1946,Buenos Aires,cuero,1110,600,9292,4483,9799,70940,0
+1946,Buenos Aires,piedras,2340,1582,30387,34012,25558,185992,0
+1946,Buenos Aires,metales,2544,3014,27705,10442,50250,190178,0
+1946,Buenos Aires,vehiculos,4155,2966,26542,6992,40840,151956,0
+1946,Buenos Aires,electrica,453,1025,5430,402,7956,40760,0
+1946,Buenos Aires,varios,1001,882,7117,4060,8685,37389,0
+1946,Buenos Aires,TOTAL MANUFACTURERAS,23365,31156,277930,216493,369843,2169810,1
+1946,Catamarca,alimentos,101,45,350,356,159,1555,0
+1946,Catamarca,textiles,9,8,1135,0,172,5174,0
+1946,Catamarca,confecciones,23,2,42,0,0,304,0
+1946,Catamarca,madera,102,26,995,218,114,2865,0
+1946,Catamarca,imprenta,6,24,69,0,36,173,0
+1946,Catamarca,quimicos,1,0,0,0,0,5,0
+1946,Catamarca,cuero,9,3,9,0,3,49,0
+1946,Catamarca,piedras,29,0,123,0,2,212,0
+1946,Catamarca,metales,17,1,15,23,40,74,0
+1946,Catamarca,vehiculos,26,12,76,10,96,260,0
+1946,Catamarca,electrica,2,0,1,0,1,10,0
+1946,Catamarca,varios,8,0,17,1,8,51,0
+1946,Catamarca,TOTAL MANUFACTURERAS,333,121,2832,608,631,10732,0
+1946,Cordoba,alimentos,2220,2213,11120,18958,13205,102571,0
+1946,Cordoba,tabaco,4,10,48,0,58,331,0
+1946,Cordoba,textiles,32,17,352,55,190,870,0
+1946,Cordoba,confecciones,716,592,2199,0,412,13358,0
+1946,Cordoba,madera,793,275,5379,1904,5044,18732,0
+1946,Cordoba,papel,21,53,567,517,561,3272,0
+1946,Cordoba,imprenta,234,302,1067,6,883,5982,0
+1946,Cordoba,quimicos,85,130,575,206,624,4626,0
+1946,Cordoba,caucho,1,1,2,0,0,6,0
+1946,Cordoba,cuero,325,220,1806,19,1151,8567,0
+1946,Cordoba,piedras,834,328,5183,12329,1623,22468,0
+1946,Cordoba,metales,668,114,1564,875,2033,7622,0
+1946,Cordoba,vehiculos,1462,833,6547,4587,9705,29783,0
+1946,Cordoba,electrica,144,27,336,73,184,1616,0
+1946,Cordoba,varios,307,144,1327,1334,746,4653,0
+1946,Cordoba,TOTAL MANUFACTURERAS,7846,5259,38072,40863,36419,224457,0
+1946,Corrientes,alimentos,275,159,1649,2638,1174,8343,0
+1946,Corrientes,tabaco,13,33,488,0,18,2056,0
+1946,Corrientes,textiles,6,6,13,316,263,481,0
+1946,Corrientes,confecciones,89,21,291,0,10,1693,0
+1946,Corrientes,madera,106,96,1895,1312,1759,7948,0
+1946,Corrientes,imprenta,40,48,171,1,81,625,0
+1946,Corrientes,quimicos,14,18,156,213,35,1137,0
+1946,Corrientes,cuero,59,12,217,175,104,1242,0
+1946,Corrientes,piedras,110,7,390,81,173,715,0
+1946,Corrientes,metales,57,9,82,30,106,317,0
+1946,Corrientes,vehiculos,160,101,1028,377,1264,3948,0
+1946,Corrientes,electrica,16,2,51,0,4,197,0
+1946,Corrientes,varios,30,4,75,270,182,357,0
+1946,Corrientes,TOTAL MANUFACTURERAS,975,516,6506,5413,5173,29059,1
+1946,Entre Rios,alimentos,663,1055,6308,15973,2250,39605,0
+1946,Entre Rios,tabaco,17,37,724,6,33,1206,0
+1946,Entre Rios,textiles,19,21,491,1212,18,834,0
+1946,Entre Rios,confecciones,143,21,338,13,24,1613,0
+1946,Entre Rios,madera,258,107,1528,1247,1225,5181,0
+1946,Entre Rios,papel,2,0,5,0,0,6,0
+1946,Entre Rios,imprenta,87,80,485,1,271,1691,0
+1946,Entre Rios,quimicos,20,33,339,584,138,2771,0
+1946,Entre Rios,cuero,101,32,410,112,85,1480,0
+1946,Entre Rios,piedras,271,81,1346,7250,558,8026,0
+1946,Entre Rios,metales,152,21,405,221,511,1491,0
+1946,Entre Rios,vehiculos,406,268,2398,915,4665,8601,0
+1946,Entre Rios,electrica,31,5,60,32,60,308,0
+1946,Entre Rios,varios,69,18,448,489,316,777,0
+1946,Entre Rios,TOTAL MANUFACTURERAS,2239,1779,15285,28055,10154,73590,0
+1946,Jujuy,alimentos,97,390,1252,27973,159,19644,0
+1946,Jujuy,textiles,1,0,40,0,0,193,0
+1946,Jujuy,confecciones,51,11,71,0,1,478,0
+1946,Jujuy,madera,63,59,1131,867,157,4221,0
+1946,Jujuy,imprenta,13,9,71,1,44,224,0
+1946,Jujuy,quimicos,5,14,248,0,0,2801,0
+1946,Jujuy,cuero,22,5,53,0,0,279,0
+1946,Jujuy,piedras,26,2,138,6,45,360,0
+1946,Jujuy,metales,41,61,330,2027,110,1983,0
+1946,Jujuy,vehiculos,51,23,174,19,118,611,0
+1946,Jujuy,electrica,9,0,8,0,3,46,0
+1946,Jujuy,varios,9,5,40,34,97,213,0
+1946,Jujuy,TOTAL MANUFACTURERAS,388,579,3556,30927,734,31053,0
+1946,La Rioja,alimentos,160,45,429,467,214,3667,0
+1946,La Rioja,textiles,5,4,198,0,5,1571,1
+1946,La Rioja,confecciones,26,5,38,0,0,190,0
+1946,La Rioja,madera,130,12,1022,199,39,3768,0
+1946,La Rioja,imprenta,10,5,45,0,4,92,0
+1946,La Rioja,cuero,11,0,19,0,1,75,0
+1946,La Rioja,piedras,29,6,224,114,20,612,0
+1946,La Rioja,metales,11,0,18,7,11,48,0
+1946,La Rioja,vehiculos,30,6,68,16,49,395,0
+1946,La Rioja,electrica,3,0,1,3,16,7,0
+1946,La Rioja,varios,11,0,28,0,70,68,0
+1946,La Rioja,TOTAL MANUFACTURERAS,426,83,2090,806,429,10493,0
+1946,Mendoza,alimentos,1654,1498,10052,16968,18747,156749,0
+1946,Mendoza,textiles,3,0,5,0,0,19,0
+1946,Mendoza,confecciones,254,378,865,0,65,6664,0
+1946,Mendoza,madera,431,94,2764,997,4468,10694,0
+1946,Mendoza,papel,3,3,76,50,127,234,0
+1946,Mendoza,imprenta,58,190,497,2,350,3456,0
+1946,Mendoza,quimicos,54,147,1024,1080,1364,9891,0
+1946,Mendoza,petroleo,3,51,134,17289,4,4943,0
+1946,Mendoza,caucho,1,0,0,0,0,6,0
+1946,Mendoza,cuero,64,13,115,0,77,603,0
+1946,Mendoza,piedras,160,118,1501,295,8695,8376,0
+1946,Mendoza,metales,221,69,643,90,709,4616,0
+1946,Mendoza,vehiculos,490,186,1837,374,2023,8581,0
+1946,Mendoza,electrica,64,16,92,110,155,625,0
+1946,Mendoza,varios,89,111,437,399,472,2730,0
+1946,Mendoza,TOTAL MANUFACTURERAS,3549,2874,20042,37654,37256,218187,0
+1946,Salta,alimentos,201,167,1282,19691,744,16891,0
+1946,Salta,tabaco,1,4,13,30,0,126,0
+1946,Salta,textiles,3,21,352,425,277,2136,0
+1946,Salta,confecciones,83,31,183,0,6,1270,0
+1946,Salta,madera,242,277,4516,3406,780,18639,0
+1946,Salta,imprenta,20,63,241,1,70,786,0
+1946,Salta,quimicos,9,10,40,43,12,470,0
+1946,Salta,petroleo,2,56,153,2352,0,5918,0
+1946,Salta,cuero,47,7,205,12,26,629,0
+1946,Salta,piedras,50,54,624,4629,83,2860,0
+1946,Salta,metales,47,19,315,0,125,854,0
+1946,Salta,vehiculos,100,75,1008,229,677,3127,0
+1946,Salta,electrica,13,12,47,9,43,222,0
+1946,Salta,varios,22,1,84,82,158,307,0
+1946,Salta,TOTAL MANUFACTURERAS,840,797,9063,30909,3001,54235,0
+1946,San Juan,alimentos,359,445,2634,5882,4637,39571,0
+1946,San Juan,confecciones,49,45,177,0,13,1063,0
+1946,San Juan,madera,100,35,717,175,1038,2355,0
+1946,San Juan,imprenta,19,83,148,0,137,838,0
+1946,San Juan,quimicos,8,29,121,368,108,1282,0
+1946,San Juan,caucho,1,0,0,0,1,4,0
+1946,San Juan,cuero,21,1,54,0,3,266,1
+1946,San Juan,piedras,86,12,491,62,104,1198,1
+1946,San Juan,metales,73,1,107,13,141,554,0
+1946,San Juan,vehiculos,162,49,794,150,540,2747,1
+1946,San Juan,electrica,13,0,18,9,5,123,0
+1946,San Juan,varios,21,12,79,0,471,245,0
+1946,San Juan,TOTAL MANUFACTURERAS,912,712,5340,6659,7198,50246,1
+1946,San Luis,alimentos,157,87,455,963,583,3100,0
+1946,San Luis,tabaco,1,4,109,0,1,104,0
+1946,San Luis,textiles,1,0,2,0,0,3,0
+1946,San Luis,confecciones,47,15,131,0,5,695,0
+1946,San Luis,madera,318,44,2610,902,273,8412,0
+1946,San Luis,imprenta,13,13,83,1,23,228,0
+1946,San Luis,quimicos,4,0,5,0,441,27,1
+1946,San Luis,cuero,28,3,95,0,73,194,0
+1946,San Luis,piedras,78,2,229,195,64,532,0
+1946,San Luis,metales,33,0,39,49,44,208,0
+1946,San Luis,vehiculos,80,25,170,136,141,875,0
+1946,San Luis,electrica,7,2,9,0,2,32,0
+1946,San Luis,varios,16,0,62,10,43,96,1
+1946,San Luis,TOTAL MANUFACTURERAS,783,195,3999,2256,1693,14506,1
+1946,Santa Fe,alimentos,2702,3845,24754,31592,28896,191215,1
+1946,Santa Fe,tabaco,9,68,988,0,209,7986,0
+1946,Santa Fe,textiles,30,78,1064,1625,611,4665,0
+1946,Santa Fe,confecciones,1140,739,4563,407,867,27204,0
+1946,Santa Fe,madera,1200,694,14457,4256,9039,38324,0
+1946,Santa Fe,papel,44,77,1299,14005,989,13509,0
+1946,Santa Fe,imprenta,307,638,2208,361,2051,13556,1
+1946,Santa Fe,quimicos,194,597,4011,11128,12742,55279,1
+1946,Santa Fe,petroleo,2,69,272,9976,2,22861,1
+1946,Santa Fe,caucho,6,1,20,0,7,110,0
+1946,Santa Fe,cuero,344,151,1770,1444,642,8886,0
+1946,Santa Fe,piedras,884,181,5425,588,3679,18508,0
+1946,Santa Fe,metales,991,583,7532,2267,9228,32009,0
+1946,Santa Fe,vehiculos,1776,1494,13320,5941,22537,57733,1
+1946,Santa Fe,electrica,199,101,811,1833,494,4109,1
+1946,Santa Fe,varios,450,266,2597,1666,3848,9893,1
+1946,Santa Fe,TOTAL MANUFACTURERAS,10278,9582,85091,87089,95841,505847,1
+1946,Santiago del Estero,alimentos,217,159,853,1398,1137,4592,0
+1946,Santiago del Estero,textiles,9,16,414,438,111,1917,0
+1946,Santiago del Estero,confecciones,55,22,152,0,11,830,0
+1946,Santiago del Estero,madera,373,507,11798,3080,546,45586,0
+1946,Santiago del Estero,imprenta,12,17,69,0,52,378,0
+1946,Santiago del Estero,quimicos,6,29,270,500,0,2108,0
+1946,Santiago del Estero,cuero,17,5,75,0,38,245,0
+1946,Santiago del Estero,piedras,59,24,586,3400,44,3428,0
+1946,Santiago del Estero,metales,33,1,321,14,478,2050,0
+1946,Santiago del Estero,vehiculos,137,68,600,384,502,1808,0
+1946,Santiago del Estero,electrica,4,0,5,0,1,11,0
+1946,Santiago del Estero,varios,20,4,60,9,22,183,0
+1946,Santiago del Estero,TOTAL MANUFACTURERAS,942,852,15203,9223,2942,63136,0
+1946,Tucuman,alimentos,314,1759,9508,89610,1993,94200,0
+1946,Tucuman,textiles,1,8,182,145,0,138,0
+1946,Tucuman,confecciones,201,221,510,0,80,6310,0
+1946,Tucuman,madera,157,116,1463,956,984,5365,0
+1946,Tucuman,papel,7,17,178,400,11,1151,0
+1946,Tucuman,imprenta,33,138,399,314,500,3124,0
+1946,Tucuman,quimicos,41,116,660,676,269,8842,0
+1946,Tucuman,cuero,90,22,275,3,183,2212,0
+1946,Tucuman,piedras,88,30,760,180,388,2155,0
+1946,Tucuman,metales,144,50,1054,234,816,3531,0
+1946,Tucuman,vehiculos,204,718,3925,4260,862,14262,1
+1946,Tucuman,electrica,30,25,81,0,118,433,1
+1946,Tucuman,varios,65,35,358,180,308,1289,0
+1946,Tucuman,TOTAL MANUFACTURERAS,1375,3255,19353,96958,6512,143012,0
+1946,Comodoro Rivadavia,alimentos,54,36,384,485,429,2013,0
+1946,Comodoro Rivadavia,confecciones,33,1,37,0,4,355,0
+1946,Comodoro Rivadavia,madera,24,6,73,30,109,358,0
+1946,Comodoro Rivadavia,imprenta,8,18,44,0,31,231,0
+1946,Comodoro Rivadavia,quimicos,4,1,9,0,25,82,0
+1946,Comodoro Rivadavia,petroleo,2,15,183,6267,0,20423,0
+1946,Comodoro Rivadavia,cuero,12,0,13,0,3,93,0
+1946,Comodoro Rivadavia,piedras,17,0,74,0,0,319,0
+1946,Comodoro Rivadavia,metales,14,26,863,12,22,2152,0
+1946,Comodoro Rivadavia,vehiculos,49,11,174,374,227,941,0
+1946,Comodoro Rivadavia,electrica,6,1,2,0,3,38,0
+1946,Comodoro Rivadavia,varios,7,0,13,2,8,71,0
+1946,Comodoro Rivadavia,TOTAL MANUFACTURERAS,230,115,1869,7170,861,27076,1
+1946,Chaco,alimentos,323,317,2031,8405,1519,17114,1
+1946,Chaco,tabaco,3,0,103,0,0,134,0
+1946,Chaco,textiles,79,429,1261,8436,3692,14714,0
+1946,Chaco,confecciones,84,24,309,0,40,1372,0
+1946,Chaco,madera,311,211,4912,2570,350,15104,0
+1946,Chaco,papel,2,0,2,0,0,49,0
+1946,Chaco,imprenta,24,32,111,0,73,603,0
+1946,Chaco,quimicos,20,206,2230,7762,1278,19731,0
+1946,Chaco,cuero,23,3,33,0,4,135,0
+1946,Chaco,piedras,161,5,504,114,74,1140,0
+1946,Chaco,metales,48,22,349,79,915,1998,0
+1946,Chaco,vehiculos,194,99,783,650,787,2781,0
+1946,Chaco,electrica,16,1,19,5,5,108,0
+1946,Chaco,varios,40,11,125,181,164,550,0
+1946,Chaco,TOTAL MANUFACTURERAS,1328,1360,12772,28202,8901,75533,1
+1946,Chubut,alimentos,47,13,85,275,102,555,0
+1946,Chubut,confecciones,12,9,28,0,2,134,0
+1946,Chubut,madera,36,50,157,359,66,319,0
+1946,Chubut,imprenta,11,4,29,0,13,121,0
+1946,Chubut,quimicos,2,2,5,0,13,55,0
+1946,Chubut,piedras,17,0,51,36,3,128,0
+1946,Chubut,metales,8,0,5,3,26,55,0
+1946,Chubut,vehiculos,50,10,79,153,189,441,0
+1946,Chubut,electrica,4,0,2,0,2,59,0
+1946,Chubut,varios,14,8,89,79,59,651,0
+1946,Chubut,TOTAL MANUFACTURERAS,201,96,530,905,475,2518,0
+1946,Formosa,alimentos,51,39,295,218,117,1553,1
+1946,Formosa,textiles,6,17,24,826,0,383,0
+1946,Formosa,confecciones,17,0,41,0,0,165,1
+1946,Formosa,madera,54,101,927,508,236,2544,0
+1946,Formosa,imprenta,7,8,49,0,13,116,0
+1946,Formosa,quimicos,4,44,275,2243,25,5774,0
+1946,Formosa,cuero,14,4,32,6,2,131,0
+1946,Formosa,piedras,42,0,100,10,13,224,1
+1946,Formosa,metales,12,1,31,3,35,98,1
+1946,Formosa,vehiculos,21,8,109,106,115,325,0
+1946,Formosa,electrica,3,0,12,5,1,12,0
+1946,Formosa,varios,8,0,19,54,3,80,0
+1946,Formosa,TOTAL MANUFACTURERAS,239,222,1914,3979,560,11405,0
+1946,La Pampa,alimentos,315,115,724,2664,438,5160,1
+1946,La Pampa,textiles,2,0,0,0,0,5,0
+1946,La Pampa,confecciones,78,1,135,3,3,674,0
+1946,La Pampa,madera,125,56,1663,1134,618,6942,0
+1946,La Pampa,papel,1,0,0,0,0,8,0
+1946,La Pampa,imprenta,36,21,91,2,44,410,0
+1946,La Pampa,quimicos,12,3,18,0,13,117,0
+1946,La Pampa,cuero,21,0,21,0,2,213,0
+1946,La Pampa,piedras,80,3,154,1,75,596,0
+1946,La Pampa,metales,71,6,98,145,125,461,0
+1946,La Pampa,vehiculos,279,47,489,934,558,2411,0
+1946,La Pampa,electrica,15,5,9,0,39,70,0
+1946,La Pampa,varios,21,0,27,20,116,107,0
+1946,La Pampa,TOTAL MANUFACTURERAS,1056,257,3429,4903,2031,17174,0
+1946,Misiones,alimentos,258,91,608,1715,473,4470,1
+1946,Misiones,tabaco,3,3,124,0,0,51,0
+1946,Misiones,textiles,2,8,30,95,112,455,0
+1946,Misiones,confecciones,39,14,83,27,2,622,1
+1946,Misiones,madera,355,128,2113,4737,275,8072,0
+1946,Misiones,imprenta,18,18,60,0,32,346,1
+1946,Misiones,quimicos,127,19,145,1364,0,1179,1
+1946,Misiones,cuero,32,3,35,0,1,144,1
+1946,Misiones,piedras,99,5,281,247,23,614,1
+1946,Misiones,metales,37,6,66,22,88,325,1
+1946,Misiones,vehiculos,131,28,545,412,340,2077,0
+1946,Misiones,electrica,12,0,10,3,13,104,0
+1946,Misiones,varios,17,4,92,105,18,241,1
+1946,Misiones,TOTAL MANUFACTURERAS,1130,327,4192,8727,1377,18700,1
+1946,Neuquen,alimentos,73,12,112,268,79,866,0
+1946,Neuquen,confecciones,13,0,21,0,0,203,0
+1946,Neuquen,madera,44,31,394,1007,244,1557,1
+1946,Neuquen,imprenta,7,2,29,1,13,121,0
+1946,Neuquen,petroleo,2,6,68,1984,0,1981,0
+1946,Neuquen,cuero,9,0,8,0,2,49,0
+1946,Neuquen,piedras,37,3,131,27,20,303,0
+1946,Neuquen,metales,13,15,251,198,317,2496,0
+1946,Neuquen,vehiculos,37,18,84,305,60,572,0
+1946,Neuquen,electrica,4,0,1,3,2,27,0
+1946,Neuquen,varios,3,0,4,3,2,24,0
+1946,Neuquen,TOTAL MANUFACTURERAS,242,87,1103,3796,739,8199,1
+1946,Rio Negro,alimentos,417,184,867,1904,1440,15034,0
+1946,Rio Negro,textiles,1,0,6,0,0,0,1
+1946,Rio Negro,confecciones,30,32,78,201,13,551,0
+1946,Rio Negro,madera,131,58,1333,1951,983,4985,1
+1946,Rio Negro,imprenta,22,5,55,0,49,291,0
+1946,Rio Negro,quimicos,7,1,37,31,21,150,0
+1946,Rio Negro,cuero,21,0,30,0,5,304,0
+1946,Rio Negro,piedras,96,1,329,4,34,787,0
+1946,Rio Negro,metales,33,3,80,109,100,332,0
+1946,Rio Negro,vehiculos,132,91,586,187,623,3000,0
+1946,Rio Negro,electrica,9,1,6,9,12,54,0
+1946,Rio Negro,varios,16,6,76,289,66,758,0
+1946,Rio Negro,TOTAL MANUFACTURERAS,915,382,3483,4685,3346,26246,1
+1946,Santa Cruz,alimentos,24,37,179,1351,27,5072,0
+1946,Santa Cruz,confecciones,10,0,14,0,0,92,0
+1946,Santa Cruz,madera,17,0,38,110,42,151,0
+1946,Santa Cruz,imprenta,11,5,28,6,12,113,0
+1946,Santa Cruz,quimicos,1,0,1,0,0,8,0
+1946,Santa Cruz,cuero,2,0,7,0,0,15,0
+1946,Santa Cruz,piedras,12,0,48,12,11,99,0
+1946,Santa Cruz,metales,13,0,10,19,8,128,0
+1946,Santa Cruz,vehiculos,32,4,75,118,86,521,0
+1946,Santa Cruz,electrica,4,0,4,0,0,30,0
+1946,Santa Cruz,varios,1,0,0,0,1,17,0
+1946,Santa Cruz,TOTAL MANUFACTURERAS,127,46,404,1616,187,6246,1
+1946,Tierra del Fuego,alimentos,7,22,384,976,0,1449,1
+1946,Tierra del Fuego,madera,16,4,102,658,0,428,1
+1946,Tierra del Fuego,imprenta,1,0,0,0,0,4,1
+1946,Tierra del Fuego,vehiculos,2,3,12,14,0,78,1
+1946,Tierra del Fuego,TOTAL MANUFACTURERAS,26,29,498,1648,0,1959,1
